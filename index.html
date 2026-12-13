@@ -144,7 +144,7 @@ svg text{font-family:var(--sans);font-variant-numeric:tabular-nums}
 .ad b i{font-style:normal;color:var(--blue);margin-right:6px;font-weight:700}
 .ad span{display:block;font-size:14.5px;color:var(--ink2);margin-top:4px}
 .copyrow{display:flex;align-items:center;gap:34px;margin-top:22px;padding:16px 0 0}
-.copyrow q{font:500 24px/1.2 var(--serif);font-weight:600;color:var(--navy);quotes:"“" "”"}
+.copyrow q{font:500 24px/1.2 var(--serif);font-weight:600;color:var(--navy);quotes:"“" "”" "“" "”"}
 .copyrow .lab{margin-right:6px}
 /* ===== s7 roadmap ===== */
 .rm{display:grid;grid-template-columns:1fr 360px;gap:64px;margin-top:30px}
@@ -252,8 +252,8 @@ h2{font-size:56px;margin-top:22px;letter-spacing:-.01em}
 .cd .n{font:700 15px var(--sans);color:var(--blue);margin-top:6px}
 .cd p{font-size:15.5px;line-height:1.5;color:var(--ink2);margin-top:8px}
 .quote{margin-top:34px;padding:22px 0 0;border-top:1px solid var(--line);display:flex;align-items:baseline;gap:28px}
-.quote q{font:600 34px/1.2 var(--serif);color:var(--navy);quotes:"“" "”"}
-.quote q+q::before{content:"·  “";color:var(--blue)}
+.quote q{font:600 34px/1.2 var(--serif);color:var(--navy);quotes:"“" "”" "“" "”"}
+.quote q+q::before{content:"·  “"}
 /* s7 */
 .wk3{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:36px;align-items:end}
 .wc3 .hd3{font:600 22px var(--sans);color:var(--navy)}.wc3 .dt{font-size:16px;color:var(--mut);margin-top:4px}
@@ -267,6 +267,8 @@ h2{font-size:56px;margin-top:22px;letter-spacing:-.01em}
 .sum4>div{padding:16px 24px}.sum4>div+div{border-left:1px solid var(--line)}
 .sum4 b{display:block;font:700 24px var(--sans);color:var(--navy);margin-top:6px;letter-spacing:-.01em}.sum4 b.bl{color:var(--blue)}
 .sum4 span.x{font-size:14px;color:var(--ink2)}
+.as3{margin-top:26px!important}.as3>div{padding:22px 26px!important}.as3 .pair .num{font-size:30px!important;white-space:nowrap}.as3 .who{min-height:0!important}.set4{margin-top:18px!important}.set4 b{font-size:17px!important}.ref{position:static!important;margin-top:12px}
+.quote{gap:18px!important}.quote q{font-size:26px!important;white-space:nowrap}.quote q::after{content:"”"}.quote q::before{content:"“"}.quote q+q::before{content:"·  “"}
 </style>
 <section class="s dark cover"><div class="w">
 <img class="cov-logo" src="assets/fa-logo-white.png" alt="French Atelier">
@@ -313,7 +315,7 @@ h2{font-size:56px;margin-top:22px;letter-spacing:-.01em}
 <g fill="#1D3C9B"><rect x="108" y="74.4" width="96" height="285.6"/><rect x="292" y="26.8" width="96" height="333.2"/><rect x="476" y="26.8" width="96" height="333.2"/><rect x="660" y="105" width="96" height="255"/></g>
 <rect x="661" y="27.8" width="94" height="77.2" fill="#DCE3F5" stroke="#1D3C9B" stroke-width="1.5" stroke-dasharray="4 3"/>
 <line x1="64" x2="800" y1="360" y2="360" stroke="#000034" stroke-width="1.5"/>
-<g fill="#FFFFFF" font-size="16" font-weight="700" text-anchor="middle"><text x="156" y="342">$4,200</text><text x="340" y="342">$4,900</text><text x="524" y="342">$4,900</text><text x="708" y="322">$3,750–</text><text x="708" y="342">$4,900</text></g>
+<g fill="#FFFFFF" font-size="16" font-weight="700" text-anchor="middle"><text x="156" y="342">$4,200</text><text x="340" y="342">$4,900</text><text x="524" y="342">$4,900</text><text x="708" y="333" font-size="15">$3,750–</text><text x="708" y="352" font-size="15">$4,900</text></g>
 <line x1="64" x2="800" y1="305.6" y2="305.6" stroke="#FFFFFF" stroke-width="6"/><line x1="64" x2="800" y1="305.6" y2="305.6" stroke="#000034" stroke-width="2" stroke-dasharray="7 5"/>
 <text x="810" y="302" font-size="14" font-weight="700" fill="#000034">Q1 goal</text><text x="810" y="320" font-size="14" fill="#334155">$800 / sale</text>
 <polyline points="156,74.4 340,193.4 524,276.7 708,293.7" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round"/>
