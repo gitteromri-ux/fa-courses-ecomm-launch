@@ -176,16 +176,130 @@ body.shownotes .notes{display:block}
 .brand img{height:34px;width:auto;display:block}.brand span{padding-left:10px;border-left:1px solid #2A3160;color:#C9D3E0;font-weight:600}
 .covlogo{height:64px;width:auto;display:block;margin-bottom:28px}
 .callout b,.big,.tbar b,.gate b,.kv strong{color:#FFFFFF}
+/* === presentation readability layer === */
+:root{--mut:#B9C3D6;--sub:#E4EAF5;--dim:#8E9AB8;--fablue:#93A0FF}
+.s{padding:84px clamp(18px,4vw,56px) 52px}
+.w{max-width:1320px}
+.eyebrow{font-size:16px;margin-bottom:14px}.eyebrow .n{font-size:14px;color:#E4EAF5}
+h1{font-size:clamp(44px,4.9vw,74px);line-height:1.05;max-width:1180px;font-weight:750}
+h2,h2.sm2{font-size:clamp(32px,3.35vw,50px);line-height:1.08;font-weight:750;margin-bottom:clamp(18px,2vw,28px);max-width:1280px}
+h2.sm2{margin-bottom:16px}
+h1 em,h2 em{color:#93A0FF;font-size:1.06em}
+.sub{font-size:22px;color:#E4EAF5}
+.kl{font-size:14px;color:#C9D3E0;letter-spacing:.1em}
+.kv{font-size:19px;color:#FFFFFF}.ks{font-size:16px;color:#C9D3E0}
+.src{font-size:12.5px;color:#7F8BA8;bottom:12px}
+.tag{font-size:12px;padding:4px 8px}
+.tag.v{background:#1A238F;color:#FFFFFF;border-color:#3A46D9}
+/* royal focal surfaces */
+.royal{background:linear-gradient(135deg,#2330B8,#3A46D9)!important;border:1px solid #6E7BFF!important;box-shadow:0 18px 50px -12px #2330B8aa}
+.royal,.royal *{color:#FFFFFF!important}.royal .kl{opacity:.85}
+.royal .tag{background:#FFFFFF22!important;border-color:#FFFFFF66!important}
+/* cover */
+.covlogo{height:84px;margin-bottom:30px}
+.crow{gap:22px;margin-top:40px;max-width:1240px}.callout{padding:26px 28px}
+.crow .callout b{font-size:clamp(40px,3.8vw,58px);color:#FFF}
+.callout span{font-size:17px;color:#E4EAF5}.callout em{color:#C9D3E0}
+.crow .callout:last-child{background:linear-gradient(135deg,#2330B8,#3A46D9);border-color:#6E7BFF}
+.crow .callout:last-child *{color:#fff}
+/* master plan */
+.mp{display:grid;grid-template-columns:2.7fr 1fr;gap:26px;align-items:center}
+.mpw{background:#070B2E;border:1px solid #2A3290;border-radius:22px;padding:14px 10px 4px}
+.mpc{width:100%;height:auto;display:block;font-family:Inter,sans-serif}
+.mpc .gl{stroke:#1E2550;stroke-width:1.5}.mpc .yl{fill:#C9D3E0;font-size:16px;font-weight:600;text-anchor:end}
+.mpc .bv{fill:#FFFFFF;font-size:19px;font-weight:800;text-anchor:middle}
+.mpc .cv{fill:#FFFFFF;font-size:21px;font-weight:800}.mpc .pv{fill:#B5BEFF;font-size:20px;font-weight:800}
+.mpc .es{font-size:12px;font-weight:700;fill:#C9D3E0;letter-spacing:.08em}
+.mpc .xl{fill:#FFFFFF;font-size:17px;font-weight:700;text-anchor:middle}.mpc .gt{fill:#B5BEFF;font-size:16px;font-weight:700}
+.mpl{display:flex;flex-direction:column;gap:14px}
+.lg{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:center}
+.lg b{display:block;font-size:19px}.lg span{font-size:14.5px;color:#C9D3E0}
+.lg i{display:block;width:30px;height:20px;border-radius:5px}.lg .k1{background:linear-gradient(#3A46D9,#1A238F)}
+.lg .k2{height:5px;background:#fff;position:relative}.lg .k3{height:0;border-top:4px dashed #B5BEFF;border-radius:0}
+.base{border-radius:18px;padding:18px 20px}.base b{display:block;font-family:'Instrument Serif',serif;font-weight:400;font-size:46px;line-height:1}.base span{font-size:16px}
+.allest{font-size:15px;color:#E4EAF5}
+/* slide 2 */
+.why3 p{font-size:22px}.why3 small{font-size:17px;color:#E4EAF5}.why3 .mn{font-size:40px}
+.why3 li{padding:18px 22px}
+.offer2 .ob b{font-size:clamp(34px,3.2vw,46px)}.ob .kv{font-size:17px}
+/* slide 3 */
+.kc b{font-size:clamp(44px,4.2vw,62px)}
+.bl{font-size:16.5px;color:#fff}.bn{font-size:16px;color:#C9D3E0}.bc{font-size:18px}
+.br{grid-template-columns:210px 1fr 140px 200px}.bt{height:18px}
+.side .sl{font-size:21px}.side .dim{font-size:16px}
+.g3+.cpm{margin-top:24px}.bars{gap:16px}
+/* slide 4 targeting */
+.as3{gap:16px}
+.asc{padding:16px 18px}
+.ash .tier{font-size:14px}.ash b{font-size:23px;margin:4px 0}.ash small{font-size:11.5px;color:#9AA6C2}
+.asb span{font-size:11px;color:#C9D3E0}.asb b{font-size:30px}.asb .sz b{color:#FFFFFF}
+.asb .sz{background:linear-gradient(135deg,#2330B8,#3A46D9);border-color:#6E7BFF}.asb .sz span{color:#fff}
+.lab{font-size:12px;color:#93A0FF}.au{font-size:15px}.au i{font-size:11.5px;color:#9AA6C2}
+.ints2,.and{font-size:13px;color:#E4EAF5;line-height:1.4}.ints2 i,.and i{font-size:10px;color:#8E9AB8}
+.ex{font-size:14px;color:#E4EAF5}
+.wy{font-size:16px;font-weight:650;line-height:1.4;color:#fff}
+.as3 .asc.as3{box-shadow:0 0 0 2px #3A46D9,0 18px 50px -12px #2330B8aa}
+.shr span{font-size:11px;color:#C9D3E0}.shr p{font-size:14px;color:#E4EAF5}.shr .tot p b{font-size:19px;color:#fff}
+/* slide 5 */
+.mx-h{font-size:15px;color:#93A0FF}.mx-c b{font-size:16.5px}.mx-c small{font-size:13px;color:#C9D3E0}
+.copyrow span{font-size:26px;color:#fff}.copyrow .kl{font-size:14px}
+/* slide 6 steps */
+.steps{display:grid;grid-template-columns:1fr 1fr 1fr 1.15fr;gap:22px;align-items:end;height:250px;margin-bottom:18px}
+.stp{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;text-align:center}
+.stp b{font-family:'Instrument Serif',serif;font-weight:400;font-size:46px;line-height:1;margin-bottom:8px}
+.stp i{display:block;background:linear-gradient(#3A4590,#1E2550);border-radius:14px 14px 4px 4px;min-height:30px}
+.stp.win i{background:linear-gradient(135deg,#2330B8,#3A46D9);box-shadow:0 0 30px #3A46D988}
+.stp span{font-size:15px;font-weight:700;color:#E4EAF5;margin-top:10px}
+.stpx{align-self:center;padding:20px 24px;border-radius:20px;background:linear-gradient(135deg,#2330B8,#3A46D9);border:1px solid #6E7BFF}
+.stpx b{display:block;font-family:'Instrument Serif',serif;font-weight:400;font-size:76px;line-height:1}.stpx p{font-size:19px;font-weight:600}
+.stpx .kl,.stpx *{color:#fff}
+.wc{padding:16px 22px}.wc b{font-size:38px;margin-bottom:6px}.wc .kv{font-size:17px}.wc .ks{font-size:15px}.cps{font-size:20px;margin-top:8px}
+.tot21{margin-top:16px}.tot21>div{padding:14px 20px}.tot21 span{font-size:12.5px;color:#C9D3E0}.tot21 b{font-size:21px}
+/* slide 7 split */
+.split{display:flex;height:78px;border-radius:18px;overflow:hidden;margin-bottom:18px;border:1px solid #2A3290}
+.split>div{display:flex;flex-direction:column;justify-content:center;padding:0 24px}
+.sp1{background:linear-gradient(90deg,#1A238F,#2A3290)}.sp2{background:linear-gradient(90deg,#3A46D9,#6E7BFF)}
+.split b{font-size:22px;font-weight:800}.split span{font-size:16px;color:#E4EAF5}
+.mc{padding:18px 22px}.mc>b{font-size:clamp(48px,4.4vw,64px)}.mc>b small{font-size:18px;color:#C9D3E0}
+.mth{font-size:19px;color:#fff}.rng b,.rmp b{font-size:22px}.rng span,.rmp span{font-size:12.5px;color:#C9D3E0}.rng small{font-size:13.5px;color:#C9D3E0}
+.fn{font-size:14.5px;color:#C9D3E0}
+.royalbar{background:linear-gradient(135deg,#2330B8,#3A46D9);border-color:#6E7BFF}
+.royalbar *{color:#fff!important}.tbar b{font-size:46px}.tbar span{font-size:13px}.tbar small{font-size:14.5px}
+/* slide 8 fork */
+.fork{grid-template-columns:1.15fr 1fr;gap:26px;align-items:stretch}
+.fork .fc{padding:30px 32px;border-radius:24px}.fork .fc b{font-size:clamp(48px,4.6vw,68px)}
+.fork .fc .kl{font-size:16px}.fork .fc .kv{font-size:21px}.fc ul{font-size:20px;color:#fff}
+.fork .adj{background:#0A0F2E;border:2px dashed #3A4590}
+/* slide 9 bundles */
+.bun{position:relative;padding:34px 32px 30px;border-radius:24px;overflow:hidden;min-height:300px}
+.bun .pct{display:block;font-family:'Instrument Serif',serif;font-size:120px;line-height:.9;color:#93A0FF;margin-bottom:14px}
+.bun.royal .pct{color:#fff!important}
+.bun b{font-size:clamp(30px,2.8vw,40px)!important;font-family:Inter,sans-serif!important;font-weight:750!important}
+.bun .kv{font-size:19px}.ba{border:2px solid #3A46D9}
+.big1{font-size:26px!important;font-weight:700;margin-top:26px;padding:20px 24px;border-left:5px solid #93A0FF;background:#070B2E;border-radius:12px}
+/* slide 10 */
+.ck{padding:18px 22px}.ck p{font-size:20px}.ck .tag{font-size:13px}
+.gate{padding:30px}.gate b{font-size:68px}.gate .kv{font-size:19px}
+.one{font-size:20px}
 </style></head><body>
-<header class="bar"><div class="brand"><img src="assets/fa-logo-white.png" alt="French Atelier"><span>Courses</span></div><div class="rt"><span id="ct">1 / 10</span><button id="nt" type="button" aria-pressed="false">Notes (N)</button></div></header>
+<header class="bar"><div class="brand"><img src="assets/fa-logo-white.png" alt="French Atelier"><span>Courses</span></div><div class="rt"><span id="ct">1 / 11</span><button id="nt" type="button" aria-pressed="false">Notes (N)</button></div></header>
 <section class="s cover"><div class="w"><img class="covlogo" src="assets/fa-logo-white.png" alt="French Atelier"><p class="eyebrow">CEO strategy note · December 2026</p>
-<h1>French Atelier Courses · <em>E&#8209;commerce launch</em></h1>
+<h1>French Atelier Courses Go Direct: <em>Online Sales From Dec&nbsp;16</em></h1>
 <p class="sub">Add direct online purchase next to the call center, to grow past its capacity</p>
 <div class="crow">
 <div class="callout"><b>Dec 16, 2026</b><span>pilot launch<br><em>3 weeks · $14,000</em></span></div>
 <div class="callout"><b>Jan 5, 2027</b><span>decision point<br><em>Success or Adjustment path</em></span></div>
 <div class="callout"><b>$4,200 <span class="ar">→</span> $1,225</b><span>target cost per sale<br><em>Week 1 → Week 3</em> <span class="tag e">ESTIMATE</span></span></div>
-</div><aside class="notes"><b>Speaker notes</b>Three-week e-commerce pilot from December 16, 2026, decision on January 5, 2027.</aside><p class="src">Pilot targets: ESTIMATE</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">01</span>Why now</p><h2>Why e-commerce now, and <em>the Christmas offer</em></h2>
+</div><aside class="notes"><b>Speaker notes</b>Three-week e-commerce pilot from December 16, 2026, decision on January 5, 2027.</aside><p class="src">Pilot targets: ESTIMATE</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">01</span>Master plan</p><h2 class="sm2">The 4-Week Pilot Plan: <em>Spend Ramps, Purchases Climb, Cost per Sale Falls</em></h2>
+<div class="mp"><div class="mpw"><svg class="mpc" viewBox="0 0 960 430" role="img" aria-label="4-week pilot plan chart"><defs><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A46D9"/><stop offset="1" stop-color="#1A238F"/></linearGradient><pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#141C6B"/><line x1="0" y1="0" x2="0" y2="10" stroke="#3A46D9" stroke-width="4"/></pattern></defs>
+<line x1="90" x2="940" y1="380" y2="380" class="gl"/><text x="80" y="386" class="yl">$0K</text><line x1="90" x2="940" y1="314" y2="314" class="gl"/><text x="80" y="320" class="yl">$1K</text><line x1="90" x2="940" y1="248" y2="248" class="gl"/><text x="80" y="254" class="yl">$2K</text><line x1="90" x2="940" y1="182" y2="182" class="gl"/><text x="80" y="188" class="yl">$3K</text><line x1="90" x2="940" y1="116" y2="116" class="gl"/><text x="80" y="122" class="yl">$4K</text><line x1="90" x2="940" y1="50" y2="50" class="gl"/><text x="80" y="56" class="yl">$5K</text><rect x="140" y="103" width="120" height="277" rx="8" fill="url(#gb)"/><rect x="350" y="57" width="120" height="323" rx="8" fill="url(#gb)"/><rect x="560" y="57" width="120" height="323" rx="8" fill="url(#gb)"/><rect x="770" y="57" width="120" height="323" rx="8" fill="url(#hatch)" stroke="#7B88FF" stroke-dasharray="6 5"/><rect x="770" y="132" width="120" height="248" rx="8" fill="url(#gb)"/><text x="200" y="372" class="bv">$4,200</text><text x="410" y="372" class="bv">$4,900</text><text x="620" y="372" class="bv">$4,900</text><text x="830" y="372" class="bv">$3,750–4,900</text><line x1="90" x2="940" y1="327" y2="327" stroke="#B5BEFF" stroke-dasharray="4 6" stroke-width="2"/><text x="266" y="319" class="gt" text-anchor="start">Q1 goal $800 / sale</text>
+<polyline points="200,314 410,248 620,116 830,116" fill="none" stroke="#B5BEFF" stroke-width="4" stroke-dasharray="10 7"/><rect x="191" y="305" width="18" height="18" transform="rotate(45 200 314)" fill="#B5BEFF"/><text x="214" y="344" class="pv" text-anchor="start">1 sale <tspan class="es">EST</tspan></text><rect x="401" y="239" width="18" height="18" transform="rotate(45 410 248)" fill="#B5BEFF"/><text x="424" y="278" class="pv" text-anchor="start">2 sales <tspan class="es">EST</tspan></text><rect x="611" y="107" width="18" height="18" transform="rotate(45 620 116)" fill="#B5BEFF"/><text x="634" y="146" class="pv" text-anchor="start">4 sales <tspan class="es">EST</tspan></text><rect x="821" y="107" width="18" height="18" transform="rotate(45 830 116)" fill="#B5BEFF"/><text x="844" y="146" class="pv" text-anchor="start">4+ sales <tspan class="es">EST</tspan></text>
+<polyline points="200,103 410,218 620,299 830,316" fill="none" stroke="#FFFFFF" stroke-width="5"/><circle cx="200" cy="103" r="9" fill="#FFFFFF"/><text x="216" y="89" class="cv">$4,200 <tspan class="es">EST</tspan></text><circle cx="410" cy="218" r="9" fill="#FFFFFF"/><text x="426" y="204" class="cv">$2,450 <tspan class="es">EST</tspan></text><circle cx="620" cy="299" r="9" fill="#FFFFFF"/><text x="636" y="285" class="cv">$1,225 <tspan class="es">EST</tspan></text><circle cx="830" cy="316" r="9" fill="#FFFFFF"/><text x="830" text-anchor="middle" y="346" class="cv">~$950–1,000 <tspan class="es">EST</tspan></text><text x="200" y="412" class="xl">Week 1 · Dec 16–22</text><text x="410" y="412" class="xl">Week 2 · Dec 23–29</text><text x="620" y="412" class="xl">Week 3 · Dec 30–Jan 5</text><text x="830" y="412" class="xl">Week 4 · Jan 6–12</text></svg></div>
+<div class="mpl"><div class="lg"><i class="k1"></i><div><b>Weekly e-com spend</b><span>$ · left axis · W4 range after the gate</span></div></div>
+<div class="lg"><i class="k2"></i><div><b>Cost per sale</b><span>$ · left axis</span></div></div>
+<div class="lg"><i class="k3"></i><div><b>E-com purchases</b><span>count · 1 → 2 → 4 → 4+</span></div></div>
+<div class="base royal"><p class="kl">Runs alongside · not on this scale</p><b>$12,500 / wk</b><span>Lead gen · $50K / month</span></div>
+<p class="allest">Every chart point: <span class="tag e">ESTIMATE</span> pilot plan, not yet run</p></div></div><aside class="notes"><b>Speaker notes</b>Spend ramps 4,200 to 4,900 a week, purchases climb 1, 2, 4, then 4 plus, cost per sale falls from 4,200 to about 1,000, heading to the 800 Q1 goal. Lead gen keeps running at 12,500 a week alongside.</aside><p class="src">All chart values: ESTIMATE (pilot plan from Omri; W4 = post-gate, Jan 6–12) · lead-gen budget: from Omri</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">02</span>Why now</p><h2>The Call Center Caps Growth at ~65 Sales a Month. <em>Online Checkout Removes the Cap</em></h2>
 <div class="two">
 <ol class="why3">
 <li><span class="mn">01</span><div><p>The call center has a ceiling</p><small>~65 acquisitions a month. Every sale needs a call, so growth is capped by team hours.</small></div></li>
@@ -193,14 +307,14 @@ body.shownotes .notes{display:block}
 <li><span class="mn">03</span><div><p>December gives us the lever</p><small>A time-limited offer gives a reason to buy online now.</small></div></li>
 </ol>
 <div class="offer2">
-<div class="ob hi"><p class="kl">December sign-up</p><b>up to 55% off</b><p class="kv">month 1 · $79 instead of $179</p></div>
+<div class="ob royal"><p class="kl">December sign-up</p><b>up to 55% off</b><p class="kv">month 1 · $79 instead of $179</p></div>
 <div class="ob"><p class="kl">Full course</p><b>$795</b><p class="kv">$79 month 1 + 4 × $179</p></div>
 <div class="ob"><p class="kl">Giveaway</p><b>Flight to Paris</b><p class="kv">win a free flight</p></div>
 <div class="ob"><p class="kl">Promo code</p><b>TBD</b><p class="kv"><span class="tag r">UNVERIFIED</span></p></div>
-</div></div><aside class="notes"><b>Speaker notes</b>The call center caps growth. Direct purchase lets spend scale without agents. December offer: up to 55% off month 1, a flight to Paris, $795 course.</aside><p class="src">65/month baseline, offer and prices: from Omri · 7 online sales: Meta Graph API v21.0 · act_1358975119724184 · read-only · pulled Dec 13, 2026, 10:16–10:25 Israel time</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">02</span>Proof</p><h2>Verified account proof · <em>the high-CPM thesis</em></h2>
+</div></div><aside class="notes"><b>Speaker notes</b>The call center caps growth. Direct purchase lets spend scale without agents. December offer: up to 55% off month 1, a flight to Paris, $795 course.</aside><p class="src">65/month baseline, offer and prices: from Omri · 7 online sales: Meta Graph API v21.0 · act_1358975119724184 · read-only · pulled Dec 13, 2026, 10:16–10:25 Israel time</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">03</span>Proof</p><h2>Our Buyer Lookalike Already Sells at <em>$1,536 per Sale</em></h2>
 <div class="g3">
 <div class="kc"><p class="kl">FR US #116939 <span class="tag v">VERIFIED</span></p><b>6 sales</b><p class="kv">$15,289.31 · <strong>$2,548.22</strong> per sale</p><p class="ks">CPM $57.41 · 14 checkouts</p></div>
-<div class="kc hi"><p class="kl">Best ad set · 1% buyer LAL <span class="tag v">VERIFIED</span></p><b>$1,535.53</b><p class="kv">per sale · 4 sales on $6,142.10</p><p class="ks">#108759 · CPM $131.89</p></div>
+<div class="kc royal"><p class="kl">Best ad set · 1% buyer LAL <span class="tag v">VERIFIED</span></p><b>$1,535.53</b><p class="kv">per sale · 4 sales on $6,142.10</p><p class="ks">#108759 · CPM $131.89</p></div>
 <div class="kc"><p class="kl">EN Canada #116980 <span class="tag v">VERIFIED</span></p><b>1 sale</b><p class="kv">$3,174.82 spent</p><p class="ks">CPM $216.42 · women 55–64 · IG Feed</p></div>
 </div>
 <div class="cpm">
@@ -211,7 +325,7 @@ body.shownotes .notes{display:block}
 <div class="br"><span class="bl">Longevity · #108814</span><div class="bt"><i class="m" style="width:100%"></i></div><span class="bn">CPM $333.48</span><span class="bc m">$830.18 / sale · 19</span></div>
 </div>
 <div class="side"><p class="sl">Higher CPM = closer to buying. The buyer LAL costs <strong>4.3×</strong> more to reach than interests, and sells <strong>2.9×</strong> cheaper.</p><p class="sl dim">Signal, not yet proof: only 6 FA sales <span class="tag e">ESTIMATE</span></p></div>
-</div><aside class="notes"><b>Speaker notes</b>Six online sales at $2,548; the 1% buyer lookalike made 4 at $1,535. Longevity proves high CPM buys buyers: 19 sales at $830.</aside><p class="src">FA: Meta Graph API v21.0 · act_1358975119724184 · read-only · pulled Dec 13, 2026, 10:16–10:25 Israel time · sales are Culture Capsules, Oct–Nov 2026 · Longevity: act_1459085242361281, ad set 52673824399628, lifetime, $15,773.48 spend, same pull</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">03</span>Targeting</p><h2 class="sm2">Ad-set targeting strategy · <em>3 ad sets by buying intent</em></h2>
+</div><aside class="notes"><b>Speaker notes</b>Six online sales at $2,548; the 1% buyer lookalike made 4 at $1,535. Longevity proves high CPM buys buyers: 19 sales at $830.</aside><p class="src">FA: Meta Graph API v21.0 · act_1358975119724184 · read-only · pulled Dec 13, 2026, 10:16–10:25 Israel time · sales are Culture Capsules, Oct–Nov 2026 · Longevity: act_1459085242361281, ad set 52673824399628, lifetime, $15,773.48 spend, same pull</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">04</span>Targeting</p><h2 class="sm2">3 Proven Ad Sets Target <em>High-Intent Buyers From Day One</em></h2>
 <div class="as3"><div class="asc as1"><div class="ash"><span class="tier">AS1 · Warm</span><b>Buyers + 90-day form leads</b><small>FAC_ECOMM_AS1_WARM_Buyers232+Leads90d <span class="tag e">PROPOSED</span></small></div>
 <div class="asb"><div><span>W1 / day</span><b>$100</b></div><div><span>W2–W3 / day</span><b>$100</b></div><div class="sz"><span>Size <span class="tag v">VERIFIED</span></span><b>3,600 – 4,200</b></div></div>
 <p class="lab">Include <span class="tag v">VERIFIED</span></p><p class="au">FA Purchasers 232 — CRM sales Jan–Aug 2026<i>ID 120251221224670546 · 1,000 (Meta floor)</i></p><p class="au">FA | Submitted leads | 90 days | 16 verified forms<i>ID 120251215572850546 · 4,600–5,400</i></p>
@@ -225,15 +339,17 @@ body.shownotes .notes{display:block}
 <p class="lab">Include <span class="tag v">VERIFIED</span></p><p class="au">LAL 1% US — FA Purchasers 232<i>ID 120251221226160546 · 2.0–2.3 M</i></p><p class="au">Seed (lookalike_spec): FA Purchasers 232<i>ID 120251221224670546 · ratio 1% · US</i></p>
 <p class="lab">Exclude <span class="tag v">VERIFIED</span></p><p class="ex">FA Purchasers 232 · FA | Submitted leads | 90 days</p>
 <p class="wy">Best ad set in the account: #108759 made 4 sales at $1,535.53, 40% below the campaign average. Biggest budget.</p></div></div>
-<div class="shr"><span class="tl1">All 3 ad sets <span class="tag v">VERIFIED</span></span><div><span>Age · gender</span><p>45–65+ · men + women (genders 1, 2)</p></div><div><span>Geo</span><p>United States · home + recent</p></div><div><span>Placements</span><p>FB + IG Feed · Stories · Reels · Audience Network OFF</p></div><div><span>Optimization</span><p>Purchase · pixel 4075596186030950 · 7-day click / 1-day view</p></div><div class="tot"><span>Budget / day</span><p><b>$600</b> W1 · <b>$700</b> W2–W3 <span class="tag e">ESTIMATE</span></p></div></div><aside class="notes"><b>Speaker notes</b>Three ad sets by intent. Warm: buyers and 90-day form leads, 3,600 to 4,200 people. Cold: the 14-interest stack that already sold, 9 to 10.6 million. Lookalike: 1% of our 232 buyers, 1.6 to 1.8 million, biggest budget because it has the best cost per sale.</aside><p class="src">Audiences, IDs, interests, sizes (Meta delivery_estimate MAU, US 45–65+) and settings: Meta Graph API v21.0 · act_1358975119724184 · read-only · pulled Dec 13, 2026, 10:16–10:25 Israel time · names and budgets: PROPOSED / ESTIMATE</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">04</span>Creative</p><h2>Creative strategy · <em>3 ad sets × 4 ads</em></h2>
+<div class="shr"><span class="tl1">All 3 ad sets <span class="tag v">VERIFIED</span></span><div><span>Age · gender</span><p>45–65+ · men + women (genders 1, 2)</p></div><div><span>Geo</span><p>United States · home + recent</p></div><div><span>Placements</span><p>FB + IG Feed · Stories · Reels · Audience Network OFF</p></div><div><span>Optimization</span><p>Purchase · pixel 4075596186030950 · 7-day click / 1-day view</p></div><div class="tot"><span>Budget / day</span><p><b>$600</b> W1 · <b>$700</b> W2–W3 <span class="tag e">ESTIMATE</span></p></div></div><aside class="notes"><b>Speaker notes</b>Three ad sets by intent. Warm: buyers and 90-day form leads, 3,600 to 4,200 people. Cold: the 14-interest stack that already sold, 9 to 10.6 million. Lookalike: 1% of our 232 buyers, 1.6 to 1.8 million, biggest budget because it has the best cost per sale.</aside><p class="src">Audiences, IDs, interests, sizes (Meta delivery_estimate MAU, US 45–65+) and settings: Meta Graph API v21.0 · act_1358975119724184 · read-only · pulled Dec 13, 2026, 10:16–10:25 Israel time · names and budgets: PROPOSED / ESTIMATE</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">05</span>Creative</p><h2>12 Ads, Led by <em>Our Best-Selling Videos</em></h2>
 <div class="mx"><div class="mx-h">AS1 · Warm</div><div class="mx-c"><span class="an">A1</span><b>Hero video · Mockup-C</b><small><span class="tag r">UNVERIFIED</span> not yet uploaded</small></div><div class="mx-c"><span class="an">A2</span><b>UGC 1</b><small><span class="tag r">UNVERIFIED</span> not yet uploaded</small></div><div class="mx-c"><span class="an">A3</span><b>UGC 2</b><small><span class="tag r">UNVERIFIED</span> not yet uploaded</small></div><div class="mx-c"><span class="an">A4</span><b>Static offer · Paris</b><small><span class="tag e">ESTIMATE</span></small></div><div class="mx-h">AS2 · Cold</div><div class="mx-c im"><img src="assets/charline.jpg" alt=""><span class="an">B1</span><b>Static · Charline</b><small><span class="tag v">VERIFIED</span> <span class="apv">1,047 leads · CPL $27.09</span></small></div><div class="mx-c im"><img src="assets/stan.jpg" alt=""><span class="an">B2</span><b>Static · Stan</b><small><span class="tag v">VERIFIED</span> <span class="apv">1,060 leads · CTR 3.12%</span></small></div><div class="mx-c im"><img src="assets/seehear.jpg" alt=""><span class="an">B3</span><b>Video · See-Hear-v3</b><small><span class="tag v">VERIFIED</span> <span class="apv">1,075 leads · CPL $28.56</span></small></div><div class="mx-c"><span class="an">B4</span><b>Static offer · Paris</b><small><span class="tag e">ESTIMATE</span></small></div><div class="mx-h">AS3 · Lookalike</div><div class="mx-c"><span class="an">C1</span><b>Video · Philippe (Capsules)</b><small><span class="tag v">VERIFIED</span> <span class="apv">4 sales · $5,195.47</span></small></div><div class="mx-c im"><img src="assets/philippe_lead.jpg" alt=""><span class="an">C2</span><b>Video · Philippe</b><small><span class="tag v">VERIFIED</span> <span class="apv">57 leads · CTR 3.47%</span></small></div><div class="mx-c"><span class="an">C3</span><b>Hero video · Mockup-C</b><small><span class="tag r">UNVERIFIED</span> not yet uploaded</small></div><div class="mx-c"><span class="an">C4</span><b>Static offer · Paris</b><small><span class="tag e">ESTIMATE</span></small></div></div>
-<div class="copyrow"><span class="kl">Omri's copy, on every ad</span><span class="cq">“French online lessons”</span><span class="cq">“Same time every week”</span><span class="cq">“Enroll now — $79 your first month”</span></div><aside class="notes"><b>Speaker notes</b>Warm gets the new hero video and two UGCs. Cold reuses the proven lead-gen winners. Lookalike leads with the Philippe video that made 4 of the 6 sales.</aside><p class="src">Live creative references (ad IDs, leads, CTR, sales): Meta Graph API v21.0 · act_1358975119724184 · read-only · pulled Dec 13, 2026, 10:16–10:25 Israel time · Mockup-C and UGC files: UNVERIFIED</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">05</span>Roadmap</p><h2>3-week pilot roadmap · <em>Dec 16 – Jan 5</em></h2>
+<div class="copyrow"><span class="kl">Omri's copy, on every ad</span><span class="cq">“French online lessons”</span><span class="cq">“Same time every week”</span><span class="cq">“Enroll now — $79 your first month”</span></div><aside class="notes"><b>Speaker notes</b>Warm gets the new hero video and two UGCs. Cold reuses the proven lead-gen winners. Lookalike leads with the Philippe video that made 4 of the 6 sales.</aside><p class="src">Live creative references (ad IDs, leads, CTR, sales): Meta Graph API v21.0 · act_1358975119724184 · read-only · pulled Dec 13, 2026, 10:16–10:25 Israel time · Mockup-C and UGC files: UNVERIFIED</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">06</span>Roadmap</p><h2>Cost per Sale Falls 71% in 3 Weeks: <em>$4,200 → $1,225</em></h2>
+<div class="steps"><div class="stp"><b>$4,200</b><i style="height:100%"></i><span>Week 1 · Dec 16–22</span></div><div class="stp"><b>$2,450</b><i style="height:58%"></i><span>Week 2 · Dec 23–29</span></div><div class="stp win"><b>$1,225</b><i style="height:29%"></i><span>Week 3 · Dec 30 – Jan 5</span></div><div class="stpx"><p class="kl">Cost per sale <span class="tag e">ESTIMATE</span></p><b>−71%</b><p>$4,200 → $1,225</p></div></div>
 <div class="wk">
 <div class="wc"><p class="kl">Week 1 · Dec 16–22</p><b>$600 / day</b><p class="kv">$4,200 · learning phase</p><p class="ks">20 adds to cart · 1 sale</p><p class="cps r">CPS $4,200</p></div>
 <div class="wc"><p class="kl">Week 2 · Dec 23–29</p><b>$700 / day</b><p class="kv">$4,900 · signal builds</p><p class="ks">2 sales</p><p class="cps">CPS $2,450</p></div>
-<div class="wc hi"><p class="kl">Week 3 · Dec 30 – Jan 5</p><b>$700 / day</b><p class="kv">$4,900 · convergence</p><p class="ks">4 sales</p><p class="cps m">CPS $1,225</p></div>
+<div class="wc royal"><p class="kl">Week 3 · Dec 30 – Jan 5</p><b>$700 / day</b><p class="kv">$4,900 · convergence</p><p class="ks">4 sales</p><p class="cps m">CPS $1,225</p></div>
 </div>
-<div class="tot21"><div><span>Total</span><b>$14,000 · 7 sales</b></div><div><span>Overall CPS</span><b>$2,000 · 0.40x ROAS</b></div><div><span>Run-rate CPS (W2–W3)</span><b>$1,633 · 0.49x ROAS</b></div><div><span>Decision point</span><b class="m">Jan 5, 2027</b></div></div><aside class="notes"><b>Speaker notes</b>Ramp 600, 700, 700 a day. 7 sales, cost per sale from 4,200 to 1,225. Decide on January 5.</aside><p class="src">All values: ESTIMATE · ROAS on the $795 course price</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">06</span>Media plan</p><h2>December media plan · <em>split</em></h2>
+<div class="tot21"><div><span>Total</span><b>$14,000 · 7 sales</b></div><div><span>Overall CPS</span><b>$2,000 · 0.40x ROAS</b></div><div><span>Run-rate CPS (W2–W3)</span><b>$1,633 · 0.49x ROAS</b></div><div><span>Decision point</span><b class="m">Jan 5, 2027</b></div></div><aside class="notes"><b>Speaker notes</b>Ramp 600, 700, 700 a day. 7 sales, cost per sale from 4,200 to 1,225. Decide on January 5.</aside><p class="src">All values: ESTIMATE · ROAS on the $795 course price</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">07</span>Media plan</p><h2>$12.5K/Wk Leads + $14K E-Comm Pilot = <em>~$17.2K/Wk Combined</em></h2>
+<div class="split"><div class="sp1" style="flex:12500"><b>Leads · 73%</b><span>$12,500 / week</span></div><div class="sp2" style="flex:4667"><b>E-com · 27%</b><span>~$4,667 / week</span></div></div>
 <div class="ms">
 <div class="mc"><p class="kl">Line 1 · Leads (call center)</p><b>$12,500 <small>/ week</small></b><p class="mth">$12,500 × 4 weeks = <strong>$50,000 / month</strong></p>
 <div class="rng"><div><span>At a $22 CPL</span><b>568 leads / week</b><small>$12,500 ÷ $22 = 568</small></div><div><span>At a $20 CPL</span><b>625 leads / week</b><small>$12,500 ÷ $20 = 625</small></div></div>
@@ -242,16 +358,16 @@ body.shownotes .notes{display:block}
 <div class="rmp"><div><span>W1 · $600/day</span><b>$4,200</b></div><div><span>W2 · $700/day</span><b>$4,900</b></div><div><span>W3 · $700/day</span><b>$4,900</b></div></div>
 <p class="fn">Firm pilot commitment: $14,000 over 3 weeks</p></div>
 </div>
-<div class="tbar"><span class="tl1">Combined</span><div><span>Average weekly</span><b>~$17,167 / week</b><small>$12,500 + $4,667</small></div><div><span>Monthly run-rate (4 weeks)</span><b>~$68,667 / month</b><small>4 × ~$17,167 · e-com firm: $14,000 over 3 weeks</small></div></div><aside class="notes"><b>Speaker notes</b>Leads: $12,500 a week, $50,000 a month, 568 to 625 leads a week at $20–22. Warning: actual 30-day CPL is about $28, about 446 leads a week. E-com: $14,000 over 3 weeks. Combined about $17,167 a week, $68,667 a month.</aside><p class="src">Budgets and $20–22 CPL: from Omri (ESTIMATE) · actual CPL: Meta Graph API v21.0 · act_1358975119724184 · read-only · pulled Dec 13, 2026, 10:16–10:25 Israel time, Nov 13 – Dec 12, 2026</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">07</span>Q1 2027</p><h2>Q1 2027 strategic fork · <em>after Jan 5</em></h2>
+<div class="tbar royalbar"><span class="tl1">Combined</span><div><span>Average weekly</span><b>~$17,167 / week</b><small>$12,500 + $4,667</small></div><div><span>Monthly run-rate (4 weeks)</span><b>~$68,667 / month</b><small>4 × ~$17,167 · e-com firm: $14,000 over 3 weeks</small></div></div><aside class="notes"><b>Speaker notes</b>Leads: $12,500 a week, $50,000 a month, 568 to 625 leads a week at $20–22. Warning: actual 30-day CPL is about $28, about 446 leads a week. E-com: $14,000 over 3 weeks. Combined about $17,167 a week, $68,667 a month.</aside><p class="src">Budgets and $20–22 CPL: from Omri (ESTIMATE) · actual CPL: Meta Graph API v21.0 · act_1358975119724184 · read-only · pulled Dec 13, 2026, 10:16–10:25 Israel time, Nov 13 – Dec 12, 2026</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">08</span>Q1 2027</p><h2>Jan 5 Decides: <em>Scale to 20% Online, or Reset at $15K</em></h2>
+<div class="fk fork">
+<div class="fc royal"><p class="kl">Path A · Success</p><b>20% of acquisitions</b><p class="kv">Jan–Mar: 15–17 online sales / month on the 65 call-center base</p><ul><li>CPS trending to ~$800 by March</li><li>Q2: 40% of acquisitions (stretch 50%)</li></ul></div>
+<div class="fc adj"><p class="kl">Path B · Adjustment</p><b>January at $15K</b><p class="kv">Stabilize CPS at $1,000–$1,200</p><ul><li>Keep the winning ad set, cut the rest</li><li>Scale in February</li></ul></div>
+</div><aside class="notes"><b>Speaker notes</b>Success: 20% then 40%. Adjustment: January at $15K, then scale in February.</aside><p class="src">All values: ESTIMATE</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">09</span>Revenue per sale</p><h2>January Bundles <em>Lift Order Value Above $795</em></h2>
 <div class="fk">
-<div class="fc hi"><p class="kl">Success path</p><b>20% of acquisitions</b><p class="kv">Jan–Mar: 15–17 online sales / month on the 65 call-center base</p><ul><li>CPS trending to ~$800 by March</li><li>Q2: 40% of acquisitions (stretch 50%)</li></ul></div>
-<div class="fc"><p class="kl">Adjustment path</p><b>January at $15K</b><p class="kv">Stabilize CPS at $1,000–$1,200</p><ul><li>Keep the winning ad set, cut the rest</li><li>Scale in February</li></ul></div>
-</div><aside class="notes"><b>Speaker notes</b>Success: 20% then 40%. Adjustment: January at $15K, then scale in February.</aside><p class="src">All values: ESTIMATE</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">08</span>Revenue per sale</p><h2>January upsell · <em>bundle architecture</em></h2>
-<div class="fk">
-<div class="fc"><p class="kl">Option A</p><b>Course + Let's Speak French −35%</b><p class="kv">Full course · Let's Speak French at 35% off, with a low 8-month monthly option</p></div>
-<div class="fc"><p class="kl">Option B</p><b>Course + 3 Culture Capsules −50%</b><p class="kv">Full course · 3 Culture Capsules at 50% off (~$199 / month extra)</p></div>
+<div class="fc bun ba"><span class="pct">−35%</span><p class="kl">Option A</p><b>Course + Let's Speak French</b><p class="kv">Full course · Let's Speak French at 35% off, with a low 8-month monthly option</p></div>
+<div class="fc bun bb royal"><span class="pct">−50%</span><p class="kl">Option B</p><b>Course + 3 Culture Capsules</b><p class="kv">Full course · 3 Culture Capsules at 50% off (~$199 / month extra)</p></div>
 </div>
-<p class="one">Lifts value per customer well above $795, so an $800–$1,200 cost per sale becomes clearly profitable.</p><aside class="notes"><b>Speaker notes</b>Two bundles to lift revenue per sale above $795.</aside><p class="src">Offer structure: from Omri · final prices UNVERIFIED</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">09</span>Readiness</p><h2>Pre-launch readiness · <em>decision gate</em></h2><div class="rd"><div class="chk"><div class="ck"><p>Christmas promo code</p><span class="tag r">UNVERIFIED</span></div><div class="ck"><p>Purchase pixel test on the course checkout</p><span class="tag r">UNVERIFIED</span></div><div class="ck"><p>Mockup-C + 2 UGC files</p><span class="tag r">UNVERIFIED</span></div><div class="ck"><p>AS1–AS3 audiences exist in the account</p><span class="tag v">VERIFIED</span></div><div class="ck"><p>Zero live Meta changes without Omri's go</p><span class="tag v">RULE</span></div></div><div class="gate"><p class="kl">Decision gate</p><b>Jan 5, 2027</b><p class="kv">Review 7 target sales and the CPS trend ($4,200 → $1,225), then choose the Success or Adjustment path.</p><span class="tag e">ESTIMATE</span></div></div><aside class="notes"><b>Speaker notes</b>Three blockers before December 16. No Meta change without Omri's go. Decision on January 5.</aside><p class="src">Audiences: Meta Graph API v21.0 · act_1358975119724184 · read-only · pulled Dec 13, 2026, 10:16–10:25 Israel time · other items: status at time of pull</p></div></section>
+<p class="one big1">Lifts value per customer well above $795, so an $800–$1,200 cost per sale becomes clearly profitable.</p><aside class="notes"><b>Speaker notes</b>Two bundles to lift revenue per sale above $795.</aside><p class="src">Offer structure: from Omri · final prices UNVERIFIED</p></div></section><section class="s"><div class="w"><p class="eyebrow"><span class="n">10</span>Readiness</p><h2>3 Blockers to Clear <em>Before the Dec 16 Launch</em></h2><div class="rd"><div class="chk"><div class="ck"><p>Christmas promo code</p><span class="tag r">UNVERIFIED</span></div><div class="ck"><p>Purchase pixel test on the course checkout</p><span class="tag r">UNVERIFIED</span></div><div class="ck"><p>Mockup-C + 2 UGC files</p><span class="tag r">UNVERIFIED</span></div><div class="ck"><p>AS1–AS3 audiences exist in the account</p><span class="tag v">VERIFIED</span></div><div class="ck"><p>Zero live Meta changes without Omri's go</p><span class="tag v">RULE</span></div></div><div class="gate royal"><p class="kl">Decision gate</p><b>Jan 5, 2027</b><p class="kv">Review 7 target sales and the CPS trend ($4,200 → $1,225), then choose the Success or Adjustment path.</p><span class="tag e">ESTIMATE</span></div></div><aside class="notes"><b>Speaker notes</b>Three blockers before December 16. No Meta change without Omri's go. Decision on January 5.</aside><p class="src">Audiences: Meta Graph API v21.0 · act_1358975119724184 · read-only · pulled Dec 13, 2026, 10:16–10:25 Israel time · other items: status at time of pull</p></div></section>
 <script>
 let secs=[...document.querySelectorAll('.s')];window.__deckRefresh=()=>{secs=[...document.querySelectorAll('.s')];ct.textContent=(cur+1)+' / '+secs.length};const ct=document.getElementById('ct');let cur=0;
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');cur=secs.indexOf(e.target);ct.textContent=(cur+1)+' / '+secs.length}}),{threshold:.55});
