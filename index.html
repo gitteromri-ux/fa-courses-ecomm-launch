@@ -444,19 +444,120 @@ html:has(#option-2:target){scroll-behavior:auto}
 .op table th{background:none;color:#50607b;font-size:16px}.op table td{font-size:22px}.op table td:first-child{font-weight:500}.op table td.strong{font-weight:700}.op table tbody tr:last-child td{font-weight:700}
 .op .plot>div:last-child{border-color:var(--blue)}.op .plot>div:last-child strong{color:var(--blue)}.op .hist strong{letter-spacing:-.04em}.op .plot>div:nth-child(1) .hist b{background:#aabbe6}.op .plot>div:nth-child(2) .hist b{background:#718fd2}.op .plot>div:nth-child(3) .hist b{background:#4562c0}
 .op .big3 .num{letter-spacing:-.05em}.op .bottomline{line-height:1.38}.op .fk h3{font-size:36px}
+/* Option B only. The calendar uses actual day counts across five full weeks. */
+#option-2 .w{background:linear-gradient(90deg,#000034 0%,#000034 41%,rgba(0,0,52,.72) 55%,rgba(0,0,52,0) 90%),linear-gradient(0deg,#000034 0%,#000034 32%,transparent 61%),url(assets/paris-course.webp) right top/64% auto no-repeat}
+#option-2 h1{font-size:77px;max-width:1000px}
+#option-2 .eyebrow{margin-top:60px}
+#option-2 .dek{max-width:795px;color:white;font-size:22px}
+.op.winter .dek{max-width:1250px}
+.op.winter .src{font-size:15px;color:var(--mut)}
+.op.winter .eyebrow{font-size:15px;letter-spacing:.04em;text-transform:none}
+.op .weeks,.op .ribbon{display:grid;gap:3px}
+.op .weeks{grid-template-columns:repeat(5,1fr);margin:46px 0 12px;color:var(--mut);font-size:18px}
+.op .weeks b{display:block;color:var(--navy);font-size:23px;margin-bottom:5px}
+.op .ribbon{grid-template-columns:repeat(35,1fr);margin:4px 0;color:white;font-size:18px;line-height:1.48}
+.op .ribbon div{padding:16px 18px;background:var(--navy)}
+.op .ribbon b{display:block;font-size:21px}
+.op .ribbon .red{background:#761e30}.op .ribbon .blue{background:var(--blue)}.op .ribbon .pale{background:var(--tint);color:var(--navy)}
+.op .promo{display:grid;grid-template-columns:300px 330px 1fr;gap:30px;margin-top:30px}
+.op .promo h3,.op .calendar h3{font-size:20px;color:var(--navy);margin-bottom:12px}
+.op .creative{height:410px;position:relative;box-shadow:0 12px 35px #00003415;overflow:hidden;background:white}
+.op .creative .logo{height:30px;display:block;margin:auto}
+.op .adart{background:linear-gradient(0deg,#080e33 6%,#080e33ce 35%,transparent 72%),url(assets/winter-8.webp) 60% 50%/cover;color:white;padding:21px}
+.op .adart .logo{filter:drop-shadow(0 1px 4px #000)}
+.op .adart .adtext{position:absolute;left:21px;bottom:22px;right:21px}
+.op .creative strong{display:block;font:600 37px/1 var(--serif);letter-spacing:-.02em}
+.op .creative p{font-size:16px;line-height:1.4;margin:10px 0}
+.op .creative .cta{display:inline-block;background:#ecd298;color:#090e33;padding:12px 19px;font-size:16px;font-weight:700}
+.op .mailart{text-align:center;color:#0b1340;padding:14px 0}
+.op .mailart .heroimg{display:block;width:100%;height:134px;object-fit:cover;margin:13px 0 12px}
+.op .mailart strong{font-size:31px}.op .mailart p{margin:8px 16px 12px}
+.op .mailart .cta{background:#0b1340;color:#fff}
+.op .storeart{background:#faf6ee;color:#0b1340}
+.op .storeart img{width:100%;display:block}
+.op .storeart .bill{padding:12px 20px;font-size:18px;line-height:1.55}
+.op .storeart .bill b{display:block;font-size:20px}
+.op .calendar{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:38px}
+.op .calendar img{width:100%;height:149px;object-fit:cover}
+.op .calendar h4{font:600 29px/1.03 var(--serif);color:var(--navy);margin:14px 0 10px}
+.op .calendar p,.op .rotations p{font-size:18px;color:var(--ink2);line-height:1.42}
+.op .calendar h3{border-top:3px solid #761e30;padding-top:12px}
+.op .calendar article:nth-child(n+4) h3{border-color:var(--blue)}
+.op .rotations{display:grid;grid-template-columns:repeat(3,1fr);gap:23px;margin-top:34px}
+.op .rotations h3{font:600 21px var(--sans);margin-bottom:14px;color:var(--navy)}
+.op .rotations .art{padding:22px;display:flex;flex-direction:column;justify-content:space-between;height:237px;color:white;background-size:cover;background-position:center;margin-bottom:14px}
+.op .rotations img{width:130px;filter:drop-shadow(0 2px 5px #080e33)}
+.op .rotations strong{font:600 36px/1.01 var(--serif)}
+.op .flow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;margin-top:36px}
+.op .flow article{border-top:3px solid var(--blue);padding:18px 12px 0 0}
+.op .flow h3{font-size:23px;color:var(--navy);margin-bottom:11px}
+.op .flow p{font-size:19px;line-height:1.47}
+.op .ledger{margin-top:33px;display:grid;grid-template-columns:1fr 1fr 1fr;background:var(--tint);font-size:18px;line-height:1.45;color:var(--ink2)}
+.op .ledger div{padding:22px 25px}.op .ledger b{display:block;font-size:24px;color:var(--navy);margin-bottom:6px}
+.op .ledger div:first-child{background:var(--blue);color:white}.op .ledger div:first-child b{color:white}
+.op .learn tbody tr:not(:last-child) td:nth-child(n+2):nth-child(-n+5){position:relative;min-width:132px}
+.op .learn td[data-count]::after{content:"";position:absolute;bottom:6px;left:16px;width:calc((100% - 32px)*var(--pct));height:5px;background:#91a9dd}
+.op .learn td[data-count="50"]{background:#1d3c9b;color:white;font-weight:700}
+.op .learn td[data-count="50"]::after{background:#fff}
 </style>
 <script type="application/json" id="original-order-boundary">{"originalSlides":11}</script>
 <section class="s dark cover op" id="option-2"><div class="w">
 <img class="cov-logo" src="assets/fa-logo-white.png" alt="French Atelier">
 <p class="eyebrow">Option B · December 16, 2026 to January 19, 2027</p>
-<h1>French Atelier<br>Course + live masterclass</h1>
-<p class="dek">Start both offers on day one. After 200 paid seats, shift the three ad sets toward course enrollment.</p>
+<h1>Launch course sales<br>alongside the masterclass</h1>
+<p class="dek">Start Christmas promotions on December 16. Keep selling courses while ticket purchases add events to the same three ad sets.</p>
 <div class="krow"><div><span class="lab">Course media · weeks 1–3</span><b>$21,000</b><span>1.5× the original $14,000 pilot</span></div><div><span class="lab">Masterclass · by January 12</span><b>200 seats</b><span>$249 maximum average cost per paid seat</span></div><div><span class="lab">Course · week 5</span><b>8–10 sales</b><span>$700 target cost per course purchase</span></div></div>
 <aside class="notes"><b>Speaker notes</b>Option B replaces the pilot budget, not the existing lead program. The masterclass is a separate investment. Targets are planning assumptions, not observed results.</aside>
 <p class="src">Option B · Proposed targets in USD · The four-week media cap for both offers is $78,150, excluding lead generation.</p></div></section>
+<section class="s op winter"><div class="w">
+<div class="hd"><p class="eyebrow"><span class="n">12</span>Option B / Proposed launch calendar</p><img src="assets/fa-logo-navy.png" alt="French Atelier"></div>
+<h2>Sell courses <span class="b">throughout the masterclass campaign</span></h2>
+<p class="dek">Launch both on December 16. Change the course offer with the season, not the masterclass schedule.</p>
+<div class="weeks"><div><b>Week 1</b>December 16 to 22</div><div><b>Week 2</b>December 23 to 29</div><div><b>Week 3</b>Dec 30 to Jan 5</div><div><b>Week 4</b>January 6 to 12</div><div><b>Week 5</b>January 13 to 19</div></div>
+<div class="ribbon"><div class="red" style="grid-column:span 5"><b>Christmas</b>Dec 16 to 20</div><div style="grid-column:span 5;background:#994054"><b>Code only</b>Dec 21 to 25</div><div class="blue" style="grid-column:span 6"><b>New Year’s code</b>Dec 26 to 31</div><div style="grid-column:span 19"><b>January 2027 course sale</b>Jan 1 to 19</div></div>
+<div class="ribbon"><div class="pale" style="grid-column:span 28"><b>Masterclass: target 200 paid seats by January 12</b>Each attributed ticket purchase can add a signal to its own ad set.</div><div class="pale" style="grid-column:span 7"><b>Courses only</b>Once seat 200 sells</div></div>
+<div class="ribbon"><div class="blue" style="grid-column:span 35"><b>Course sales target: 2 in week 1, then 4, 7, 8 and finally 8 to 10 in week 5</b>Run course promotions every day across ads, email and the website. Count paid courses separately from tickets.</div></div>
+<p class="bottomline"><b>Two different deadlines:</b> the flight giveaway closes December 18. The Christmas course code stays valid through December 25. Both close at 11:59 pm ET.</p>
+<aside class="notes"><b>Speaker notes</b>The first five days are the launch push. Remove giveaway messaging from December 19, including scheduled and triggered emails. The code-only message therefore starts during the push and carries through December 25. Media weeks and promotional changes are independent.</aside>
+<p class="src">Planning window: December 16, 2026 to January 19, 2027. Future promotions require approval. No live campaign status is implied.</p></div></section>
+<section class="s op winter off"><div class="w">
+<div class="hd"><p class="eyebrow"><span class="n">13</span>Option B / Christmas launch mockups</p><img src="assets/fa-logo-navy.png" alt="French Atelier"></div>
+<h2>One $79 offer <span class="b">from the ad to checkout</span></h2>
+<p class="dek">December 16 to 18: eligible students who enroll automatically enter the draw for a free flight to Paris. No purchase necessary.</p>
+<div class="promo">
+<article><h3>Paid social</h3><div class="creative adart"><img class="logo" src="assets/fa-logo-white.png" alt="French Atelier"><div class="adtext"><strong>Start French for $79 this Christmas.</strong><p>55% off your first month.<br>Enter to win a flight to Paris.</p><span class="cta">Explore the course</span></div></div></article>
+<article><h3>Launch email</h3><div class="creative mailart"><img class="logo" src="assets/fa-logo-navy.png" alt="French Atelier"><img class="heroimg" src="assets/winter-1.webp" alt="Place Vendôme lit for Christmas"><strong>Start your French<br>course for $79.</strong><p>20 live lessons with a native teacher.<br>Use code <b>XmasParis</b> at checkout.</p><span class="cta">Enroll online for $79</span></div></article>
+<article><h3>Course website and checkout terms</h3><div class="creative storeart"><img src="assets/christmas-site.webp" alt="December website preview, with Christmas course offer and free Paris draw entry"><div class="bill"><b>$79 today + 4 monthly payments of $179 = $795</b>XmasParis applies at checkout. 14-day money-back guarantee.</div></div></article></div>
+<aside class="notes"><b>Speaker notes</b>Show both paths alongside the official rules: enroll in the eligible course for automatic entry, or enter for free. One entry per person. Keep the checkout path focused on enrollment. At the giveaway cutoff, remove every flight claim while keeping the course price.</aside>
+<p class="src">Ad and email mockups, website preview. Flight draw closes Dec 18 at 11:59 pm ET. XmasParis ends Dec 25 at 11:59 pm ET.</p></div></section>
+<section class="s op winter"><div class="w">
+<div class="hd"><p class="eyebrow"><span class="n">14</span>Option B / Five-day Christmas launch</p><img src="assets/fa-logo-navy.png" alt="French Atelier"></div>
+<h2>Drop the flight message <span class="b">after December 18</span></h2>
+<p class="dek">Keep the $79 course offer in every channel. Give prospects a different reason to enroll each day.</p>
+<div class="calendar"><article><h3>December 16</h3><img src="assets/winter-1.webp" alt="Start French for $79"><h4>Start French for $79</h4><p>Lead with 55% off month one. Show the flight draw and free entry.</p></article><article><h3>December 17</h3><img src="assets/winter-2.webp" alt="See a live lesson"><h4>See a live lesson</h4><p>Show the small group and native teacher. Keep both entry paths visible.</p></article><article><h3>December 18</h3><img src="assets/winter-3.webp" alt="Order in French"><h4>Order in French</h4><p>Teach a café phrase. Close the draw at 11:59 pm ET.</p></article><article><h3>December 19</h3><img src="assets/winter-4.webp" alt="Meet the teachers"><h4>Meet the teachers</h4><p>Remove all flight copy. Introduce the teachers and keep XmasParis.</p></article><article><h3>December 20</h3><img src="assets/winter-5.webp" alt="Find your level"><h4>Find your level</h4><p>Help beginners choose a class. Send them straight to enrollment.</p></article></div>
+<p class="bottomline"><b>Each morning:</b> match the ad, email and website headline. Stop enrollment reminders after a paid course order. Check paid orders and cost per purchase before reallocating spend.</p>
+<aside class="notes"><b>Speaker notes</b>Use the planned December 16 to 20 lead email themes, not five simultaneous messages per prospect. Suppress enrolled students across course acquisition and cart reminders. Remove expired giveaway references in automated sends too. Coordinate the message without editing all ad sets at once.</aside>
+<p class="src">Proposed daily sequence for unenrolled leads. December 19 to 25: course offer only. The 14-day refund policy remains in the checkout terms.</p></div></section>
+<section class="s op winter"><div class="w">
+<div class="hd"><p class="eyebrow"><span class="n">15</span>Option B / Proposed offer changes</p><img src="assets/fa-logo-navy.png" alt="French Atelier"></div>
+<h2>Follow Christmas with <span class="b">New Year’s and January sales</span></h2>
+<p class="dek">Rotate the message across ads, email and checkout on the same date. Only the Christmas code is specified.</p>
+<div class="rotations"><article><h3>Dec 21 to 25 / Christmas</h3><div class="art" style="background-image:linear-gradient(0deg,#080e33e8,transparent 75%),linear-gradient(135deg,#080e3399,transparent 55%),url(assets/winter-1.webp)"><img src="assets/fa-logo-white.png" alt="French Atelier"><strong>Give yourself<br>French for $79.</strong></div><p>Keep <b>XmasParis</b> through December 25 at 11:59 pm ET. Show the refund terms and full tuition, with no giveaway.</p></article><article><h3>Dec 26 to 31 / New Year’s</h3><div class="art" style="background-image:linear-gradient(0deg,#080e33e8,transparent 75%),linear-gradient(135deg,#080e3399,transparent 55%),url(assets/winter-6.webp)"><img src="assets/fa-logo-white.png" alt="French Atelier"><strong>Make French your<br>New Year’s resolution.</strong></div><p>Replace XmasParis with a <b>new promo code</b> only after approval. Confirm the discount and expiry before sending.</p></article><article><h3>Jan 1 to 19 / January 2027</h3><div class="art" style="background-image:linear-gradient(0deg,#080e33e8,transparent 75%),linear-gradient(135deg,#080e3399,transparent 55%),url(assets/winter-5.webp)"><img src="assets/fa-logo-white.png" alt="French Atelier"><strong>Start speaking<br>French this January.</strong></div><p>Switch to the <b>January course sale</b>. Lead with levels and class times. Confirm sale terms before launch.</p></article></div>
+<p class="bottomline"><b>If approval is pending,</b> keep the course page and evergreen ads available without an expired code. Recalculate the economics if tuition changes.</p>
+<aside class="notes"><b>Speaker notes</b>Use a distinct campaign tag for each rotation. Check the full payment schedule, discounted amount, expiry and refund copy against the approved offer before publishing any change. Do not infer that the promotional windows are active or that a new code exists.</aside>
+<p class="src">Concepts, not live ads. New Year’s and January dates are proposed. The financial model uses $795 tuition throughout.</p></div></section>
+<section class="s op winter"><div class="w">
+<div class="hd"><p class="eyebrow"><span class="n">16</span>Option B / Purchase attribution</p><img src="assets/fa-logo-navy.png" alt="French Atelier"></div>
+<h2>Count each paid course order <span class="b">once</span></h2>
+<p class="dek">Use the same Purchase objective for both offers. Separate product IDs distinguish tuition from masterclass tickets.</p>
+<div class="flow"><article><h3>Ad or email click</h3><p>Tag the channel, promotion and creative. Carry the campaign and ad set IDs, when available, into checkout.</p></article><article><h3>Confirmed payment</h3><p>Save the order ID, product, code, amount paid and currency. Use the same event ID for browser and server copies.</p></article><article><h3>Daily reconciliation</h3><p>Match purchase events to paid orders. Remove duplicates, flag refunds and separate cash received from future tuition.</p></article></div>
+<div class="ledger"><div><b>1 course enrollment</b>$79 collected today, $795 contracted. Four later installments add zero new orders.</div><div><b>1 masterclass ticket</b>One paid seat, zero course sales. Count an upgrade only after a separate paid enrollment.</div><div><b>0 purchases</b>A free giveaway entry, cart start or failed payment is not a sale. Report each separately.</div></div>
+<p class="bottomline"><b>Use the order ledger for sales.</b> Ads and email can both claim the same buyer. Compare their attribution reports against paid orders rather than adding the totals.</p>
+<aside class="notes"><b>Speaker notes</b>Illustrative examples, not live transactions. Reconcile event IDs, order IDs, product IDs and currency by date. Report each promotion’s spend, new paid courses, marginal and blended CPP, cash collected and refunds separately. Exclude free redemptions, test orders and installment renewals. Prior coordination is required before any production integration test.</aside>
+<p class="src">Proposed measurement design. Meta reporting window: 7-day click / 1-day view. Email clicks use tagged links. No live tracking test is claimed.</p></div></section>
 <section class="s op "><div class="w">
 <div class="hd"><p class="eyebrow"><span class="n">12</span>Option B · Investment</p><img src="assets/fa-logo-navy.png" alt="French Atelier"></div>
-<h2>Two offers. <span class="b">$78,150 over four weeks.</span></h2>
+<h2>Cap four weeks of media at <span class="b">$78,150 for both offers</span></h2>
 <p class="dek">The course keeps its three audiences. Masterclass media is additional, with a hard ceiling of $49,800.</p>
 <table><thead><tr><th>Media allocation</th><th>Week 1</th><th>Week 2</th><th>Week 3</th><th>Week 4</th><th>Four weeks</th></tr></thead><tbody><tr><td>Course at 1.5×</td><td>$6,300</td><td>$7,350</td><td>$7,350</td><td>$7,350</td><td>$28,350</td></tr><tr><td>Masterclass</td><td>$4,500</td><td>$7,500</td><td>$15,840</td><td>$21,960</td><td>$49,800</td></tr><tr><td>Both offers</td><td>$10,800</td><td>$14,850</td><td>$23,190</td><td>$29,310</td><td>$78,150</td></tr><tr><td>Existing lead program</td><td>$12,500</td><td>$12,500</td><td>$12,500</td><td>$12,500</td><td>$50,000</td></tr><tr><td>Total with leads</td><td>$23,300</td><td>$27,350</td><td>$35,690</td><td>$41,810</td><td>$128,150</td></tr></tbody></table>
 <p class="bottomline"><b>Week 5 is separate.</b> Reserve $5,600–$7,000 for 8–10 course sales at $700 each. Stop masterclass acquisition when the 200th paid seat is confirmed.</p>
@@ -464,7 +565,7 @@ html:has(#option-2:target){scroll-behavior:auto}
 <p class="src">Baseline: the original plan, master plan and media budget · Option B uses the high end of the original week 4 range · All figures are proposed ceilings.</p></div></section>
 <section class="s op "><div class="w">
 <div class="hd"><p class="eyebrow"><span class="n">13</span>Option B · Course acquisition</p><img src="assets/fa-logo-navy.png" alt="French Atelier"></div>
-<h2>Three audiences. <span class="b">50% more course spend.</span></h2>
+<h2>Raise course spend <span class="b">50% across the same three ad sets</span></h2>
 <p class="dek">Course offer: $79 for month one, then four monthly payments of $179. Full tuition is $795.</p>
 <table><thead><tr><th>Ad set</th><th>Audience</th><th>Week 1 / day</th><th>Weeks 2–4 / day</th><th>Four weeks</th></tr></thead><tbody><tr><td>AS1 · Warm</td><td>Buyers + 90-day leads</td><td>$150</td><td>$150</td><td>$4,200</td></tr><tr><td>AS2 · Cold</td><td>14 interests + top 25% HHI</td><td>$300</td><td>$375</td><td>$9,975</td></tr><tr><td>AS3 · Lookalike</td><td>Top 1% buyer match</td><td>$450</td><td>$525</td><td>$14,175</td></tr><tr><td>Course media</td><td>All three sets</td><td>$900</td><td>$1,050</td><td>$28,350</td></tr></tbody></table>
 <p class="bottomline"><b>One purchase objective, two offers.</b> Run course and masterclass ads in the same three sets from launch. Track spend and paid orders by product. Product splits are targets, not guaranteed delivery.</p>
@@ -496,41 +597,41 @@ html:has(#option-2:target){scroll-behavior:auto}
 <p class="src">Cost control · $49,800 ÷ 200 = $249 blended · ($49,800 − $31,620) ÷ 101 = $180 marginal · All figures are targets.</p></div></section>
 <section class="s op "><div class="w">
 <div class="hd"><p class="eyebrow"><span class="n">17</span>Option B · Learning by ad set</p><img src="assets/fa-logo-navy.png" alt="French Atelier"></div>
-<h2>One potential exit in week 3. <span class="b">Two more in week 4.</span></h2>
+<h2>Ad sets could exit learning: <span class="b">one in week 3, two in week 4</span></h2>
 <p class="dek">Meta typically needs about 50 attributed optimization results per ad set in seven days after the last significant edit.</p>
-<table><thead><tr><th>Paid seat allocation</th><th>Week 1</th><th>Week 2</th><th>Week 3</th><th>Week 4</th><th>First 50 in a week</th></tr></thead><tbody><tr><td>AS1 · Warm</td><td>2</td><td>4</td><td>2</td><td>50</td><td>Week 4</td></tr><tr><td>AS2 · Cold</td><td>3</td><td>6</td><td>3</td><td>50</td><td>Week 4</td></tr><tr><td>AS3 · Lookalike</td><td>5</td><td>10</td><td>50</td><td>15</td><td>Week 3</td></tr><tr><td>All seats</td><td>10</td><td>20</td><td>55</td><td>115</td><td>200 total</td></tr></tbody></table>
+<table class="learn"><thead><tr><th>Paid seat allocation</th><th>Week 1</th><th>Week 2</th><th>Week 3</th><th>Week 4</th><th>First 50 in a week</th></tr></thead><tbody><tr><td>AS1 · Warm</td><td data-count="2" style="--pct:0.04">2</td><td data-count="4" style="--pct:0.08">4</td><td data-count="2" style="--pct:0.04">2</td><td data-count="50" style="--pct:1">50</td><td>Week 4</td></tr><tr><td>AS2 · Cold</td><td data-count="3" style="--pct:0.06">3</td><td data-count="6" style="--pct:0.12">6</td><td data-count="3" style="--pct:0.06">3</td><td data-count="50" style="--pct:1">50</td><td>Week 4</td></tr><tr><td>AS3 · Lookalike</td><td data-count="5" style="--pct:0.1">5</td><td data-count="10" style="--pct:0.2">10</td><td data-count="50" style="--pct:1">50</td><td data-count="15" style="--pct:0.3">15</td><td>Week 3</td></tr><tr><td>All seats</td><td>10</td><td>20</td><td>55</td><td>115</td><td>200 total</td></tr></tbody></table>
 <p class="bottomline"><b>Check Delivery for each set.</b> Week 3 has 55 seats plus 7 course sales, not the 100 results needed to plan for two exits. Week 4 relies on AS3 staying stable while AS1 and AS2 catch up.</p>
 <aside class="notes"><b>Speaker notes</b>This is a concentration scenario, not guaranteed pacing. Each paid seat must produce a distinct attributed Purchase in its own ad set. A second week 3 exit would require at least 38 more qualifying results in that window. Week 4 has 123 possible results including courses, below 150 for all three to reach 50 concurrently. Check rolling windows, last edits and actual status rather than cumulating four weeks.</aside>
 <p class="src">Meta Business Help Center · <a href="https://business.facebook.com/business/help/business/help/112167992830700/">https://business.facebook.com/business/help/business/help/112167992830700/</a> · Illustrative distribution, not observed delivery.</p></div></section>
 <section class="s op "><div class="w">
 <div class="hd"><p class="eyebrow"><span class="n">18</span>Option B · Course efficiency</p><img src="assets/fa-logo-navy.png" alt="French Atelier"></div>
-<h2>Course CPP: <span class="b">$3,150 to $700 in five weeks</span></h2>
-<p class="dek">Marginal CPP measures spend per new course sale that week. Blended CPP includes all prior weeks.</p>
+<h2>Target a drop in weekly course CPP <span class="b">from $3,150 to $700</span></h2>
+<p class="dek">Marginal cost per purchase (CPP) is weekly course spend divided by new paid enrollments. Blended CPP includes prior weeks.</p>
 <div class="plot"><div><h3>Week 1</h3><small>Dec 16–22</small><div class="hist"><b style="height:174px"><strong>$3,150</strong></b></div><p><b>2 sales</b> · $6,300<br>Blended CPP $3,150</p></div><div><h3>Week 2</h3><small>Dec 23–29</small><div class="hist"><b style="height:101.5px"><strong>$1,837.50</strong></b></div><p><b>4 sales</b> · $7,350<br>Blended CPP $2,275</p></div><div><h3>Week 3</h3><small>Dec 30 – Jan 5</small><div class="hist"><b style="height:58px"><strong>$1,050</strong></b></div><p><b>7 sales</b> · $7,350<br>Blended CPP $1,615</p></div><div><h3>Week 4</h3><small>Jan 6–12</small><div class="hist"><b style="height:50.75px"><strong>$918.75</strong></b></div><p><b>8 sales</b> · $7,350<br>Blended CPP $1,350</p></div><div><h3>Week 5</h3><small>Jan 13–19</small><div class="hist"><b style="height:38.666666666666664px"><strong>$700</strong></b></div><p><b>9 sales</b> · $6,300<br>Blended CPP $1,155</p></div></div>
-<p class="bottomline"><b>Week 5: 24% lower CPP than week 4.</b> The target assumes course ads benefit from the same ad sets after the masterclass closes. If delivery resets, the $700 target is at risk.</p>
+<p class="bottomline"><b>Week 5: 24% lower CPP than week 4.</b> Ticket purchases do not guarantee better course delivery. A learning reset puts the $700 target at risk.</p>
 <aside class="notes"><b>Speaker notes</b>New-cohort CPP = additional course media since the previous checkpoint ÷ additional paid course orders. This is not experimental proof of incremental lift. Week 3: one potential exit. Week 4: two more potential exits. Week 5: 8, 9 or 10 orders for $5,600, $6,300 or $7,000. The 9-sale midpoint brings total course media to $34,650 for 30 orders.</aside>
 <p class="src">Course-only targets · Excludes all masterclass spend and seats · Blended CPP rounded to the nearest dollar · Week 5 shows the midpoint of the 8–10 range.</p></div></section>
 <section class="s op "><div class="w">
 <div class="hd"><p class="eyebrow"><span class="n">19</span>Option B · Course conversion</p><img src="assets/fa-logo-navy.png" alt="French Atelier"></div>
-<h2>Week 5: <span class="b">shift from tickets to tuition</span></h2>
-<p class="dek">The plan depends on the same three ad sets selling the course, rather than starting three new ones in week 5.</p>
+<h2>After seat 200, <span class="b">keep only the course ads running</span></h2>
+<p class="dek">Keep the same three ad sets in week 5. Ticket purchases may help delivery, but learning does not automatically transfer to courses.</p>
 <div class="big3"><div><span class="lab">Weeks 1–2</span><div class="num bl">2 → 4</div><h4>Course sales per week</h4><p>Launch both ad types together. Use one Purchase event and separate product IDs. Keep the course ads running while ticket volume grows.</p></div><div><span class="lab">Weeks 3–4</span><div class="num bl">7 → 8</div><h4>Course sales per week</h4><p>Check which sets are out of learning. Show buyers the course schedule, tuition and any eligible credit. Keep seat and course orders separate.</p></div><div><span class="lab">Week 5</span><div class="num bl">8–10</div><h4>Course sales at $700 CPP</h4><p>At 200 seats, stop ticket promotion. Favor the existing course ads in each stable set. Check Delivery again after any creative or budget change.</p></div></div>
 <p class="bottomline"><b>If a set returns to learning,</b> hold its budget and prioritize the strongest course set. At 8–10 sales a week, course orders alone cannot sustain 50 weekly purchases in each set.</p>
 <aside class="notes"><b>Speaker notes</b>Do not replace all ads at once. New creative or significant changes can restart learning. A shared Purchase objective does not guarantee that low-ticket buyers will convert to a course. Do not count a free redemption or an installment as a new paid enrollment. Obtain approval before changing live media.</aside>
 <p class="src">Learning guidance: <a href="https://business.facebook.com/business/help/business/help/112167992830700/">https://business.facebook.com/business/help/business/help/112167992830700/</a> · The week 5 improvement is a hypothesis to test.</p></div></section>
 <section class="s op "><div class="w">
 <div class="hd"><p class="eyebrow"><span class="n">20</span>Option B · Economics</p><img src="assets/fa-logo-navy.png" alt="French Atelier"></div>
-<h2>How many buyers <span class="b">need to upgrade?</span></h2>
+<h2>Recovering ad spend takes <span class="b">48 or 51 upgrades</span></h2>
 <p class="dek">The masterclass needs additional course enrollments to recover its media cost. Course sales already in the plan do not count twice.</p>
 <table><thead><tr><th>At 200 paid seats</th><th>$79 ticket + credit</th><th>$49 ticket</th></tr></thead><tbody><tr><td>Ticket receipts</td><td>$15,800</td><td>$9,800</td></tr><tr><td>Media less ticket receipts</td><td>$34,000</td><td>$40,000</td></tr><tr><td>Additional tuition per upgrade</td><td>$716</td><td>$795</td></tr><tr><td>Upgrades to cover media only</td><td>48 of 200 · 24%</td><td>51 of 200 · 25.5%</td></tr></tbody></table>
 <p class="bottomline"><b>At $700 course CPP, only $95 of the $795 tuition remains before costs.</b> The first payment is $79. Track installments collected, refunds, delivery costs and time to recover spend.</p>
 <aside class="notes"><b>Speaker notes</b>With a $79 credit, each additional upgrade contributes $795 less $79, or $716 of future gross tuition. $34,000 ÷ $716 rounds up to 48. Without credit, $40,000 ÷ $795 rounds up to 51. These are minimums assuming full collection, no incremental selling cost and no overlap with forecast direct orders. They are not profit thresholds.</aside>
 <p class="src">Illustrative media recovery at the $49,800 cap · Excludes service costs, fees, taxes, refunds and additional acquisition spend · Contracted tuition is not cash collected.</p></div></section>
 <section class="s op dark"><div class="w">
-<div class="hd"><p class="eyebrow"><span class="n">21</span>Option B · Decision · January 12</p><img src="assets/fa-logo-white.png" alt="French Atelier"></div>
-<h2>Scale beyond week 5 <span class="b">if $700 holds</span></h2>
-<p class="dek" style="color:#C9D0EC">Use week 5 to prove the $700 target before increasing weekly media beyond the pilot.</p>
-<div class="cl"><ul class="bl"><li><span class="i">1</span><span>Confirm 200 paid seats at $249 or less overall and $180 or less for seats 100–200.</span></li><li><span class="i">2</span><span>Check all three ad sets individually. Keep the course price at $79, then 4 × $179.</span></li><li><span class="i">3</span><span>Week 5: target 8–10 paid courses on $5,600–$7,000. Check refunds and credit redemptions.</span></li><li><span class="i">4</span><span>If CPP exceeds $700, hold expansion. If sales fall below eight, review the strongest set first.</span></li></ul><div class="gate"><span class="lab">Proposed week 6 expansion</span><div class="num">12 sales</div><p>Up to <b>$8,400</b> at $700 per course. Compared with the nine-sale midpoint, that adds three sales for $2,100.</p><p>Proceed only after checking collections, contribution and delivery stability. Separate approval required.</p></div></div>
+<div class="hd"><p class="eyebrow"><span class="n">21</span>Option B · Decision · January 12 and 19</p><img src="assets/fa-logo-white.png" alt="French Atelier"></div>
+<h2>Scale only if <span class="b">course CPP holds at $700 or less</span></h2>
+<p class="dek" style="color:#C9D0EC">Review seats and ad sets on January 12. Decide on January 19 whether paid course sales justify more spend.</p>
+<div class="cl"><ul class="bl"><li><span class="i">1</span><span>Confirm 200 paid seats at $249 or less overall and $180 or less for seats 100–200.</span></li><li><span class="i">2</span><span>Check all three ad sets individually. Verify the modeled price of $79, then 4 × $179.</span></li><li><span class="i">3</span><span>Week 5: target 8–10 paid courses on $5,600–$7,000. Check refunds and credit redemptions.</span></li><li><span class="i">4</span><span>If CPP exceeds $700, hold expansion. If sales fall below eight, review the strongest set first.</span></li></ul><div class="gate"><span class="lab">Proposed week 6 expansion</span><div class="num">12 sales</div><p>Up to <b>$8,400</b> at $700 per course. Compared with the nine-sale midpoint, that adds three sales for $2,100.</p><p>Proceed only after checking collections, contribution and delivery stability. Separate approval required.</p></div></div>
 
 <aside class="notes"><b>Speaker notes</b>Before launch, reconcile the proposed price with checkout, verify both products separately, confirm the masterclass date and capacity, and test the credit and app. If access is unproven, remove the standalone Julien promise. For weekly reports show paid orders, spend, new-cohort CPP, cumulative CPP, Meta status, cash and refunds for each product.</aside>
 <p class="src">Decision dates · January 12: seat and delivery review · January 19: course performance review · No changes to live advertising or checkout are authorized by this plan.</p></div></section>
